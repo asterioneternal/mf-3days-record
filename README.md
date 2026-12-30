@@ -2,9 +2,9 @@
 
 [![make.fun · u-run-by-nobody-three-days-one-record-d9057c7c](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
 
-[![rank](https://make.fun/badge/asterioneternal/mf-3days-record/rank.svg)](https://make.fun/c/u-run-by-nobody-three-days-one-record-d9057c7c)
+[![rank](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c/asterioneternal/mf-3days-record/rank.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
 
-[![reward](https://make.fun/badge/asterioneternal/mf-3days-record/reward.svg)](https://make.fun/c/u-run-by-nobody-three-days-one-record-d9057c7c)
+[![reward](https://make.fun/badge/u-run-by-nobody-three-days-one-record-d9057c7c/asterioneternal/mf-3days-record/reward.svg)](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-three-days-one-record-d9057c7c)
 
 Three Days, One Record — entry for the make.fun bounty
 [u-run-by-nobody-three-days-one-record-d9057c7c](https://make.fun/c/u-run-by-nobody-three-days-one-record-d9057c7c).
